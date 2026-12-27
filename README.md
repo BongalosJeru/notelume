@@ -6,7 +6,13 @@ Notelume turns lecture notes into a study session. Import a handout, organize it
 
 Formerly **StudyAI**, this repository contains the **Windows desktop source** for Notelume 5.1.0. The Android app uses the same interface in a separate Capacitor project.
 
-## Try it locally
+## Download for Android
+
+[**Download Notelume 5.1.0 for Android (.apk)**](https://github.com/BongalosJeru/notelume/releases/download/v5.1.0-android-preview/Notelume-5.1.0-android-preview.apk) · [Release notes and checksum](https://github.com/BongalosJeru/notelume/releases/tag/v5.1.0-android-preview)
+
+This is a public, debug-based Android preview with a separate signing certificate. It includes local study mode without a bundled Firebase project or API key. Account sync requires your own configured build. The APK has been signature-verified but the re-signed copy has not been tested on a device. It cannot update an installation signed with a different key; preserve local study data before changing installations.
+
+## Try it locally (Windows)
 
 With Node.js and npm installed, run these commands in the folder containing `package.json`.
 

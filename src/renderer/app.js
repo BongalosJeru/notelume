@@ -3730,3 +3730,17 @@ sketchBar9.append(...pad.querySelectorAll('.padTools'));
 
 const boot10=cover10('Opening Notelume…');
 Promise.all([wait10(720),document.fonts.ready,window.studyFirebaseConfig?.apiKey?Promise.race([restored10,wait10(1850)]):Promise.resolve()]).then(()=>reveal10(boot10));
+
+// Compact labels keep all six destinations reachable on phones.
+{
+ const short=['Account','AI','Search','Theme','Study','Sounds'];
+ const buttons=[...document.querySelectorAll('#prefMenu button')];
+ const full=buttons.map(b=>b.textContent);
+ const updateLabels=()=>{
+  const compact=document.body.classList.contains('touchLayout') &&
+    innerWidth/(Number(document.body.style.zoom)||1)<570;
+  buttons.forEach((b,i)=>{b.textContent=compact?short[i]:full[i];b.title=full[i];b.setAttribute('aria-label',full[i])});
+ };
+ updateLabels();window.addEventListener('resize',updateLabels);
+ new MutationObserver(updateLabels).observe(document.body,{attributes:true,attributeFilter:['style']});
+}

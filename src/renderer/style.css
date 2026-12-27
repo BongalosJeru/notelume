@@ -3668,3 +3668,94 @@ body.still #launch10 *:after,body.touchLayout .emblem10 svg{animation:none}
 }
 @media(orientation:portrait){body.touchLayout:not(.compact) #authScreen{justify-content:center}}
 @media(max-height:450px){.emblem10,.emblem10 img{width:56px;height:56px}.brand10{gap:6px}.sky10{height:24vh}}
+
+/* 5.1.1 • touch layout */
+.emblem10 svg{display:none}
+.emblem10 img{display:block}
+body.touchLayout #prefMenu{display:flex;flex-flow:row nowrap;gap:4px;overflow-x:auto;padding:2px;scrollbar-width:thin}
+body.touchLayout #prefMenu button{border:1px solid color-mix(in srgb,var(--t2) 30%,transparent);flex:1 0 auto;text-align:center;min-height:40px;border-radius:10px;padding:6px 8px}
+body.touchLayout #prefMenu button[aria-pressed=true]{border-color:var(--accent);background:var(--accent-soft)}
+body.touchLayout #inkPad[open]{
+ --padTop:max(var(--safeT),26px);--padBottom:max(var(--safeB),10px);
+ position:fixed;inset:var(--padTop) var(--safeR) var(--padBottom) var(--safeL);
+ margin:auto;width:calc(100% - var(--safeL) - var(--safeR) - 10px);max-width:none;
+ height:calc(var(--windowHeight) - var(--padTop) - var(--padBottom) - 8px);max-height:none;
+ padding:6px 9px 10px;box-sizing:border-box;overscroll-behavior:contain}
+body.touchLayout #inkPad .dHead{top:-6px;flex-wrap:nowrap;padding:4px 0}
+body.touchLayout #inkPad .dHead button{min-height:40px;white-space:nowrap}
+body.touchLayout #inkPad #sketchBar9{margin:4px 0 8px;gap:4px 8px}
+body.touchLayout #inkPad .padTools{gap:2px;justify-content:safe center}
+body.touchLayout #inkPad .padTools button.tool8{width:36px;height:40px;margin-left:0}
+body.touchLayout #inkPad .sheetWrap{flex:1 0 210px}
+body.touchLayout #inkPad .padHelp{margin:8px 0 6px}
+body.touchLayout #inkPad #inkCaption{min-height:54px;height:54px;padding:7px 10px}
+body.touchLayout #inkPad #padInfo{margin-top:5px}
+@media(max-width:650px){
+ body.touchLayout #prefMenu{gap:3px}
+ body.touchLayout #prefMenu button{font-size:clamp(11px,3vw,13px);padding:4px 3px;border-radius:8px}
+ body.touchLayout #page-notes #penTools{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:3px;padding:4px 0;margin:0 0 5px}
+ body.touchLayout #page-notes #penTools button.tool8{margin:0;width:100%;height:39px}
+ body.touchLayout #page-notes #penTools button[data-cmd=write]{grid-column:1/5;display:flex;align-items:center;justify-content:center;gap:6px;border-color:var(--line)}
+ body.touchLayout #page-notes #penTools button[data-cmd=write]:after{content:'Draw';font-weight:600;font-size:14px}
+ body.touchLayout #page-notes #penTools #openPad.tool8{grid-column:5/9;width:100%;padding:0 3px}
+ body.touchLayout #mainContent .studio .tool-card{padding:10px;gap:8px;min-height:0!important}
+ body.touchLayout #mainContent .studio .tool-card>.picker{min-width:0}
+ body.touchLayout #page-summary .tool-card{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+ body.touchLayout #page-summary #generateSummary{padding:0 10px;font-size:13px}
+ body.touchLayout #page-quiz .tool-card>div{width:100%;display:flex;gap:5px!important;justify-content:space-between;align-items:center}
+ body.touchLayout #page-quiz .tool-card .examMode{flex-wrap:nowrap;gap:1px;font-size:13px}
+ body.touchLayout #page-quiz .examMode span{padding:8px 6px}
+ body.touchLayout #page-quiz .tool-card>div>div{gap:3px!important}
+ body.touchLayout #quizCountBtn{width:55px!important;min-width:0;padding:0 6px;gap:3px;justify-content:space-between}
+ body.touchLayout #page-quiz #generateQuiz{padding:0 9px;font-size:13px}
+ body.touchLayout #page-quiz #resetQuizBtn{flex:1 0 100%}
+ body.touchLayout #page-flashcards .tool-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.22fr);align-items:center}
+ body.touchLayout #flashNoteSelectBtn{grid-column:1/-1}
+ body.touchLayout #page-flashcards .tool-card:not(:has(#flashControls[style*="flex"]))>div:first-of-type{grid-column:1/-1}
+ body.touchLayout #page-flashcards #flashControls{flex-wrap:nowrap;gap:6px;min-width:0;width:100%}
+ body.touchLayout #page-flashcards .tool-card .btn{width:100%;padding:0 3px;min-width:0;height:43px;font-size:12px}
+ body.touchLayout #page-flashcards #shuffleFlash{flex:1}
+ body.touchLayout #page-flashcards #resetFlash{flex:1.55}
+ body.touchLayout #inkPad .padTools button.tool8{width:clamp(30px,9vw,38px)}
+}
+@media(max-width:460px){
+ body.touchLayout #page-quiz .tool-card>div>div>label{display:none}
+}
+@media(min-width:760px) and (min-height:501px) and (orientation:landscape){
+ body.touchLayout #mainContent .rail{height:clamp(45px,7.5dvh,58px);min-height:44px}
+ body.touchLayout #mainContent #page-today{padding-block:clamp(8px,1.6dvh,16px)}
+ body.touchLayout #page-today .desk{padding-bottom:0}
+ body.touchLayout #page-today .vista{min-height:clamp(130px,25dvh,240px)!important;padding-block:10px;margin-bottom:0}
+ body.touchLayout #page-today #focusTitle{margin:4px 0 2px}
+ body.touchLayout #page-today #focusAction{margin-top:8px;padding:8px 14px}
+ body.touchLayout #page-today .desk>h3,body.touchLayout #page-today .recent{margin:clamp(6px,1.4dvh,14px) 0 0}
+ body.touchLayout #page-today .shortcuts,body.touchLayout #page-today #recentList{margin-top:6px}
+ body.touchLayout #page-today .shortcuts button{padding:6px 14px;min-height:46px}
+ body.touchLayout #page-today #insights,body.touchLayout #page-today #reviewList:not(:empty){margin:8px 0}
+ body.touchLayout #page-today #recentList button,body.touchLayout #page-today #reviewList button{min-height:40px;padding:6px 15px}
+ body.touchLayout #mainContent #page-notes.writing.active{padding:8px 12px}
+ body.touchLayout #mainContent #page-notes.writing .page-header{margin-bottom:7px}
+ body.touchLayout #mainContent #page-notes.writing .notes-composer{padding:7px 14px}
+ body.touchLayout #page-notes.writing #noteTitleInput{height:34px;font-size:22px;padding:0 0 4px}
+ body.touchLayout #page-notes.writing #penTools{padding:2px 0;margin:0}
+ body.touchLayout #page-notes.writing #tabRow6 button{height:36px}
+ body.touchLayout #page-notes.writing .composer-footer{padding-top:6px}
+ body.touchLayout #page-notes.writing #paper4 #notesInput{font-size:16px;line-height:1.55;padding-block:6px}
+ body.touchLayout #inkPad #sketchBar9 .padTools{width:auto;display:flex}
+}
+@media(min-width:760px) and (min-height:501px) and (max-height:700px) and (orientation:landscape){
+ body.touchLayout #mainContent #page-today{padding-block:6px}
+ body.touchLayout #page-today .vista{min-height:120px!important;padding-block:6px}
+ body.touchLayout #page-today #focusAction{margin-top:5px;padding:6px 12px}
+ body.touchLayout #page-today .desk>h3,body.touchLayout #page-today .recent{margin-top:5px;font-size:16px}
+ body.touchLayout #page-today #insights{margin:5px 0}
+ body.touchLayout #page-today #recentList button{padding-block:4px;min-height:36px}
+ body.touchLayout #page-today #recentList,body.touchLayout #page-today .shortcuts{margin-top:4px}
+ body.touchLayout #mainContent:has(#page-today.active){padding-bottom:calc(69px + var(--safeB))}
+ body.touchLayout:has(#page-today.active) #touchDock#touchDock{height:58px}
+ body.touchLayout:has(#page-today.active) #touchDock i{height:48px}
+}
+@media(min-width:650px) and (orientation:portrait){
+ body.touchLayout #page-today .desk{padding-bottom:0}
+ body.touchLayout #page-today .recent,body.touchLayout #page-today .desk>h3{margin-top:15px}
+}

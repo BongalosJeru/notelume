@@ -4,13 +4,13 @@ Notelume turns lecture notes into a study session. Import a handout, organize it
 
 ![Notelume Today dashboard](docs/screenshots/notelume-1.png)
 
-Formerly **StudyAI**, this repository contains the **Windows desktop source** for Notelume 5.1.0. The Android app uses the same interface in a separate Capacitor project.
+Formerly **StudyAI**, this repository contains the **Windows desktop source** for Notelume 5.1.1. The Android app uses the same interface in a separate Capacitor project.
 
 ## Download for Android
 
-[**Download Notelume 5.1.0 for Android (.apk)**](https://github.com/BongalosJeru/notelume/releases/download/v5.1.0-android-preview/Notelume-5.1.0-android-preview.apk) · [Release notes and checksum](https://github.com/BongalosJeru/notelume/releases/tag/v5.1.0-android-preview)
+[**Download Notelume 5.1.1 for Android (.apk)**](https://github.com/BongalosJeru/notelume/releases/download/v5.1.1-android-preview/Notelume-5.1.1-android-preview.apk) · [Release notes and checksum](https://github.com/BongalosJeru/notelume/releases/tag/v5.1.1-android-preview)
 
-This is a public, debug-based Android preview with a separate signing certificate. It includes local study mode without a bundled Firebase project or API key. Account sync requires your own configured build. The APK has been signature-verified but the re-signed copy has not been tested on a device. It cannot update an installation signed with a different key; preserve local study data before changing installations.
+This is a public, debug-based Android preview with a separate signing certificate. It includes local study mode without a bundled Firebase project or API key. Account sync requires your own configured build. The APK has been signature-verified but the re-signed copy has not been tested on a device. Android still shows 1.0 in system settings. Check the version inside Notelume for 5.1.1. This preview can update the 5.1.0 public preview signed with the same key. Keep your personal build if you use account sync.
 
 ## Try it locally (Windows)
 
